@@ -2,7 +2,7 @@ Welcome to the reg-gen wiki! Nothing much to see for now, but that might change 
 
 Release instructions for maintainers:
 
-```
+```bash
 # For rgt, we first make a pull request from “develop” to “master”, directly on github.
 # This must be reviewed by at least another developer before being mergeable.
 # Then we must build a distribution package and upload it on PiPy.
